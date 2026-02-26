@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --buttons-color: rgba(157, 255, 58, 1);
+    --text-color: rgba(255, 255, 255, 1);
+    --paragraph-color: rgba(153, 153, 153, 1);
+    --background-color: rgba(0, 0, 0, 1);
+    --secondary-background-color: rgba(15, 15, 15, 1);
+}
+.header{
+    background-color: var(--background-color);
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.logo__img{
+    max-width: 100%;
+    display: block;
+}
+.nav__login--button{
+    border: none;
+    color: var(--text-color);
+    background-color: transparent;
+}
+.nav__try--button{
+    background-color: var(--buttons-color);
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+}
+.nav__try--button:hover{
+    background-color: rgba(157, 255, 58, 0.8);
+    cursor: pointer;
+}
+.nav__try--button:active{
+    background-color: rgba(157, 255, 58, 0.6);
+}
